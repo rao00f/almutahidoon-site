@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 90 980 600" role="img" aria-label="شركة المتحدون القابضة — WINS HOLDING">
+<style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300..800&amp;family=Rubik:wght@300..900&amp;display=block');</style>
+<defs>
+<linearGradient id="lkl-wt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B5A69"></stop><stop offset="1" stop-color="#16808F"></stop></linearGradient>
+<linearGradient id="lkl-ll" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7F8A92" stop-opacity="0"></stop><stop offset="1" stop-color="#7F8A92"></stop></linearGradient>
+<linearGradient id="lkl-lr" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#7F8A92" stop-opacity="0"></stop><stop offset="1" stop-color="#7F8A92"></stop></linearGradient>
+</defs>
+<svg x="370" y="104" width="574" height="382" viewBox="0 0 574 382">
+<defs>
+<linearGradient id="lkl-d" x1="0" y1="0" x2=".55" y2="1"><stop offset="0" stop-color="#11788A"></stop><stop offset=".55" stop-color="#0A4F5E"></stop><stop offset="1" stop-color="#05303B"></stop></linearGradient>
+<linearGradient id="lkl-l" x1=".2" y1="1" x2=".8" y2="0"><stop offset="0" stop-color="#13889B"></stop><stop offset=".5" stop-color="#0B6575"></stop><stop offset="1" stop-color="#073B48"></stop></linearGradient>
+<linearGradient id="lkl-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11788A"></stop><stop offset="1" stop-color="#05303B"></stop></linearGradient>
+<linearGradient id="lkl-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C979F"></stop><stop offset="1" stop-color="#5A646C"></stop></linearGradient>
+<linearGradient id="lkl-s" gradientUnits="userSpaceOnUse" x1="10" y1="300" x2="570" y2="110"><stop offset="0" stop-color="#A3AEB5"></stop><stop offset=".22" stop-color="#0E5868"></stop><stop offset=".62" stop-color="#128093"></stop><stop offset="1" stop-color="#0A5666"></stop></linearGradient>
+<mask id="lkl-ms" maskUnits="userSpaceOnUse" x="0" y="0" width="574" height="382"><rect width="574" height="382" fill="#fff"></rect><path d="M49.66 279.18A303.51 82.13 -23.89 1 0 473.56 86.58A277.73 76.33 -25.03 1 1 49.66 279.18Z" fill="#000" stroke="#000" stroke-width="15.0" stroke-linejoin="round"></path></mask>
+<mask id="lkl-m3" maskUnits="userSpaceOnUse" x="0" y="0" width="574" height="382"><rect width="574" height="382" fill="#fff"></rect><path d="M176.0 146.0L250.0 146.0Q259.0 146.0 264.16 153.37L393.32 337.88L380.96 357.8Q374.64 368.0 362.64 368.0L343.4 368.0Q331.4 368.0 324.52 358.17Z" fill="#000" stroke="#000" stroke-width="15.0" stroke-linejoin="round"></path></mask>
+</defs>
+<g mask="url(#lkl-ms)">
+<g mask="url(#lkl-m3)">
+<path class="wm-p wm-p1" d="M8.0 146.0L82.0 146.0Q91.0 146.0 95.58 153.74L193.27 318.76L165.0 364.0L137.06 364.0Z" fill="url(#lkl-d)"></path>
+<path class="wm-p wm-p2" d="M120.19 335.5L228.66 161.94L261.75 209.21L165.0 364.0L137.06 364.0Z" fill="url(#lkl-l)"></path>
+<path class="wm-bar wm-b1" d="M297.0 133.0L338.5 98.97L338.5 318.86L297.0 259.57Z" fill="url(#lkl-b)"></path>
+<path class="wm-bar wm-b2" d="M352.0 87.9L394.0 53.46L394.0 257.31L352.0 279.67Z" fill="url(#lkl-b)"></path>
+<path class="wm-bar wm-b3" d="M405.5 44.03L447.0 10.0L447.0 224.58L405.5 250.54Z" fill="url(#lkl-g)"></path>
+</g>
+<path class="wm-p wm-p3" d="M176.0 146.0L250.0 146.0Q259.0 146.0 264.16 153.37L393.32 337.88L380.96 357.8Q374.64 368.0 362.64 368.0L343.4 368.0Q331.4 368.0 324.52 358.17Z" fill="url(#lkl-d)"></path>
+<path class="wm-p wm-p4" d="M374.76 267.8L476.97 202.95L380.96 357.8Q374.64 368.0 362.64 368.0L331.4 368.0L321.45 353.79Z" fill="url(#lkl-l)"></path>
+</g>
+<path class="wm-sw" d="M49.66 279.18A303.51 82.13 -23.89 1 0 473.56 86.58A277.73 76.33 -25.03 1 1 49.66 279.18Z" fill="url(#lkl-s)"></path>
+</svg>
+<text class="ar" x="640" y="582" text-anchor="middle" direction="rtl" font-family="Rubik, sans-serif" font-weight="650" font-size="91.50" fill="#0C3E4B">شركة المتحدون القابضة</text>
+<text class="en" x="640" y="668" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="450" font-size="59.20" letter-spacing="21.31"><tspan fill="url(#lkl-wt)">WINS</tspan><tspan fill="#5E6870"> HOLDING</tspan></text>
+<rect class="l1" x="151.4" y="651" width="104" height="2" rx="1" fill="url(#lkl-ll)"></rect>
+<rect class="l2" x="1003.3" y="651" width="104" height="2" rx="1" fill="url(#lkl-lr)"></rect>
+</svg>
